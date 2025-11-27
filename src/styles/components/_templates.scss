@@ -1,0 +1,47 @@
+.templates {
+  padding: 15rem 67rem;
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22rem;
+  }
+
+  &__arrows_container {
+    display: flex;
+    gap: 5rem;
+  }
+
+  &__arrow {
+    display: block;
+    padding: 10rem;
+    width: 30rem;
+    height: 30rem;
+    background-color: #ECECEC;
+    color: #626264;
+    border-radius: 10rem;
+  }
+
+  &__swiper {
+    overflow: hidden;
+  }
+
+  &__card_container {
+    gap: 15rem;
+  }
+
+  &__card {
+    width: 249rem;
+    height: 443rem;
+    border-radius: 8rem;
+    background-color: #fff;
+  }
+
+  &__card-variant1 {
+    background: url('/abstract1.png') center / contain no-repeat;
+  }
+  &__card-variant2 {
+    background: url('/abstract2.png') center / contain no-repeat;
+  }
+}

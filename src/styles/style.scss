@@ -1,0 +1,46 @@
+@use '@styleComponents/_header.scss';
+@use '@styleComponents/_templates.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Manrope, sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  font-size: 1px;
+
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (min-width: 1470px) { :root { font-size: 1.167px; } }
+@media (min-width: 1710px) { :root { font-size: 1.33px; } }
+@media (min-width: 1950px) { :root { font-size: 1.5px; } }
+@media (min-width: 2190px) { :root { font-size: 2px; } }
+@media (min-width: 2940px) { :root { font-size: 2.5px; } }
+@media (min-width: 3700px) { :root { font-size: 2.83px; } }
+
+body { margin: 0; background-color: #F5F5F5; }
+
+a, p, span {
+  font-size: 12rem;
+}
+
+h1, h2, h3, h4, h5, h6 { margin: 0; }
+
+h2 {
+  font-weight: 700;
+  font-size: 28rem;
+  line-height: 100%;
+  letter-spacing: 0.2rem;
+  vertical-align: middle;
+}
+
+.swiper-slide {
+  width: auto !important;
+}

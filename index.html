@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notice Test</title>
+  </head>
+  <body>
+    <div class="header">
+      <div class="header__content">
+        <a class="header__logo" href="#"><img src="/store-front-logo.png" alt="Store Front"></a>
+        <div class="header__menu">
+          <div class="header__links">
+            <a href="#">Фотосессии</a>
+            <a href="#">Соц сети</a>
+            <div class="header__dropdown">
+              <span href="#" id="service_dropdown">Сервисы</span>
+              <div id="service_dropdown_menu" class="header__dropdown_menu">
+                <a href="#">NanaBanana</a>
+                <a href="#">Google Imagine</a>
+                <a href="#">Flux 2.5 PRO</a>
+                <a href="#">Highfield soul</a>
+                <a href="#">Seedream 4K</a>
+                <a href="#">Runaway</a>
+              </div>
+            </div>
+
+            <a href="#">Клуб AI</a>
+          </div>
+          <div class="header__icon_container">
+            <svg class="header__theme_icon"><use href="src/assets/sprite.svg#icon-moon"></use></svg>
+            <svg class="header__theme_icon header__theme_icon-disable"><use href="src/assets/sprite.svg#icon-moon"></use></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="templates">
+      <div class="templates__head">
+        <h2>Выбери шаблон</h2>
+        <div class="templates__arrows_container">
+          <svg class="templates__arrow arrow-prev"><use href="src/assets/sprite.svg#icon-arrow-left"></use></svg>
+          <svg class="templates__arrow arrow-next"><use href="src/assets/sprite.svg#icon-arrow-right"></use></svg>
+        </div>
+      </div>
+
+      <div class="swiper templates__swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant1"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant2"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant1"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant2"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant1"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant2"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant1"></div>
+          </div>
+          <div class="swiper-slide">
+            <div class="templates__card templates__card-variant2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

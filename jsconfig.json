@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/scripts/components/*"],
+      "@styles/*": ["src/styles/*"],
+      "@styleComponents/*": ["src/styles/components/*"],
+      "@assets/*": ["public/assets/*"],
+    }
+  },
+  "include": ["src/**/*", "assets/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
